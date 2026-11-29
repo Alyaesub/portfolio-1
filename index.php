@@ -1,5 +1,13 @@
 <?php
 require_once "controllers/routeur.php";
+
+// Page /offres : vraie page server-rendered avec ses propres balises OG
+$requestPath = trim(parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/');
+if (($page ?? '') === 'offres' || $requestPath === 'offres') {
+	http_response_code(200);
+	require __DIR__ . '/offres.php';
+	exit;
+}
 ?>
 <!DOCTYPE html>
 
