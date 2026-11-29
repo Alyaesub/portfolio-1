@@ -150,7 +150,7 @@
         <span class="tag">Tarifs des audits communiqués sur demande</span>
       </div>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://tally.so/r/0V8jx0" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-clipboard-check"></i> Faites votre propre test en moins de 2 minutes</a>
+        <a class="btn btn-primary" href="https://tally.so/r/0V8jx0" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-clipboard-check"></i>Votre site testé en 2 min</a>
         <a class="btn" href="/contact"><i class="fa-solid fa-envelope"></i> Me contacter</a>
       </div>
     </section>
